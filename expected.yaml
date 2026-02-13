@@ -26,6 +26,7 @@ records:
       - 2606:50c0:8001::153
       - 2606:50c0:8002::153
       - 2606:50c0:8003::153
+    MX: []
     TXT:
       # selectel mail ownership key, do not remove
       - "d0d4eb40-b110-4a04-ab0d-09aa03582434"
