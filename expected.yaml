@@ -43,5 +43,10 @@ records:
     CAA: []
   selcloud._domainkey:
     TXT: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDCLdYrTXR9EHFuESawjkF3BNFN2eyrgayZ3u4qkrd4+Zy+sZcBuQXk5xcaKjNj7Z9WDoHscyp1oaN+hS3LMdCsZlBC168VUaexQzG10XnTvCIluWEtQAhF5Hoi2u9VJzZtLYcF/QhYlU6ZCbggnbJtdjquIfIHsxVvMzIKuqWo4wIDAQAB"
+  # yandex cloud postbox dkim
+  egt42dntsvj34rblmdjo-1._domainkey:
+    CNAME: egt42dntsvj34rblmdjo-1.dkim.pstbx.ru
+  egt42dntsvj34rblmdjo-2._domainkey:
+    CNAME: egt42dntsvj34rblmdjo-2.dkim.pstbx.ru
   _dmarc:
     TXT: "v=DMARC1; p=quarantine;"
