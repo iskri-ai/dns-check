@@ -5,6 +5,9 @@
 # exist. Names and types that aren't listed are not checked. The supported
 # types are A, AAAA, CNAME, MX, TXT and CAA. A name with a CNAME lists no
 # other types. Always quote TXT values.
+#
+# A comment says only what a record is for, and only when its name or
+# value doesn't show it.
 domain: iskri.io
 nameservers:
   - a.ns.selectel.ru
@@ -16,11 +19,13 @@ expiry:
   min_days_left: 30
 records:
   "@":
+    # github pages
     A:
       - 185.199.108.153
       - 185.199.109.153
       - 185.199.110.153
       - 185.199.111.153
+    # github pages
     AAAA:
       - 2606:50c0:8000::153
       - 2606:50c0:8001::153
@@ -28,7 +33,7 @@ records:
       - 2606:50c0:8003::153
     MX: []
     TXT:
-      # selectel mail ownership key, do not remove
+      # selectel mail ownership key
       - "d0d4eb40-b110-4a04-ab0d-09aa03582434"
       - "v=spf1 include:spf.mail.selcloud.ru ?all"
       # mail.ru postmaster domain verification
