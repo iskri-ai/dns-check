@@ -19,6 +19,18 @@
     "since": "2026-11-22T04:23:46.424614+00:00",
     "status": "ok"
   },
+  "records @ MX": {
+    "since": "2026-12-02T07:50:44.248027+00:00",
+    "status": "ok"
+  },
+  "records @ TXT": {
+    "since": "2026-12-02T07:50:44.248027+00:00",
+    "status": "ok"
+  },
+  "records _dmarc TXT": {
+    "since": "2026-12-02T07:50:44.248027+00:00",
+    "status": "ok"
+  },
   "records _github-pages-challenge-iskri-ai TXT": {
     "since": "2026-11-22T04:23:46.424614+00:00",
     "status": "ok"
@@ -33,6 +45,10 @@
   },
   "records demo CAA": {
     "since": "2026-11-22T04:23:46.424614+00:00",
+    "status": "ok"
+  },
+  "records selcloud._domainkey TXT": {
+    "since": "2026-12-02T07:50:44.248027+00:00",
     "status": "ok"
   },
   "records www CNAME": {
