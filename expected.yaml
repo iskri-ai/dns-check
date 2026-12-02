@@ -26,6 +26,11 @@ records:
       - 2606:50c0:8001::153
       - 2606:50c0:8002::153
       - 2606:50c0:8003::153
+    MX: []
+    TXT:
+      # selectel mail ownership key, do not remove
+      - "d0d4eb40-b110-4a04-ab0d-09aa03582434"
+      - "v=spf1 include:spf.mail.selcloud.ru ?all"
     CAA: []
   www:
     CNAME: iskri-ai.github.io
@@ -36,3 +41,7 @@ records:
       - 135.106.181.10
     AAAA: []
     CAA: []
+  selcloud._domainkey:
+    TXT: "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDCLdYrTXR9EHFuESawjkF3BNFN2eyrgayZ3u4qkrd4+Zy+sZcBuQXk5xcaKjNj7Z9WDoHscyp1oaN+hS3LMdCsZlBC168VUaexQzG10XnTvCIluWEtQAhF5Hoi2u9VJzZtLYcF/QhYlU6ZCbggnbJtdjquIfIHsxVvMzIKuqWo4wIDAQAB"
+  _dmarc:
+    TXT: "v=DMARC1; p=quarantine;"
