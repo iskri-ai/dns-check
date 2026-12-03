@@ -47,6 +47,14 @@
     "since": "2026-11-22T04:23:46.424614+00:00",
     "status": "ok"
   },
+  "records egt42dntsvj34rblmdjo-1._domainkey CNAME": {
+    "since": "2026-12-03T06:39:15.371280+00:00",
+    "status": "ok"
+  },
+  "records egt42dntsvj34rblmdjo-2._domainkey CNAME": {
+    "since": "2026-12-03T06:39:15.371280+00:00",
+    "status": "ok"
+  },
   "records selcloud._domainkey TXT": {
     "since": "2026-12-02T07:50:44.248027+00:00",
     "status": "ok"
