@@ -31,6 +31,8 @@ records:
       # selectel mail ownership key, do not remove
       - "d0d4eb40-b110-4a04-ab0d-09aa03582434"
       - "v=spf1 include:spf.mail.selcloud.ru ?all"
+      # mail.ru postmaster domain verification
+      - "mailru-verification: a08dff6ad6149420"
     CAA: []
   www:
     CNAME: iskri-ai.github.io
