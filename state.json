@@ -24,8 +24,8 @@
     "status": "ok"
   },
   "records @ TXT": {
-    "since": "2026-12-02T07:50:44.248027+00:00",
-    "status": "ok"
+    "since": "2026-12-07T11:09:02.170635+00:00",
+    "status": "fail"
   },
   "records _dmarc TXT": {
     "since": "2026-12-02T07:50:44.248027+00:00",
