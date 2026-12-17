@@ -50,5 +50,8 @@ records:
     CNAME: egt42dntsvj34rblmdjo-1.dkim.pstbx.ru
   egt42dntsvj34rblmdjo-2._domainkey:
     CNAME: egt42dntsvj34rblmdjo-2.dkim.pstbx.ru
+  # gmail postmaster tools domain verification
+  5iaspd2uw7ee:
+    CNAME: gv-isaaoqyfmkykip.dv.googlehosted.com
   _dmarc:
     TXT: "v=DMARC1; p=quarantine;"
