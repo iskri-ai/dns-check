@@ -58,20 +58,11 @@ The GitHub schedule trigger started few of the runs in this repo, so the workflo
 - **dns-check checks**: every hour at :08 and :38, body `{"ref":"master","inputs":{"heartbeat":"false"}}`.
 - **dns-check daily summary**: daily at 04:23 UTC, body `{"ref":"master","inputs":{"heartbeat":"true"}}`.
 
-Both send `POST https://api.github.com/repos/iskri-ai/dns-check/actions/workflows/dns-check.yml/dispatches` with the headers `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2026-03-10` and `Content-Type: application/json`. With this version, a successful call returns 200 with the ID and URLs of the new run. Each job has cron-job.org notifications on for a failed call, a success after a failure and a disabled job. The minutes avoid the top of the hour, when cron-job.org and the GitHub API are busiest. The cron-job.org account uses 2FA and an email address outside iskri.io.
+Both send `POST https://api.github.com/repos/iskri-ai/dns-check/actions/workflows/dns-check.yml/dispatches` with the headers `Accept: application/vnd.github+json`, `Authorization: Bearer <token>`, `X-GitHub-Api-Version: 2026-03-10` and `Content-Type: application/json`. With this version, a successful call returns 200 with the ID and URLs of the new run. Each job has cron-job.org notifications on for a failed call, a success after a failure and a disabled job. The minutes avoid the top of the hour, when cron-job.org and the GitHub API are busiest.
 
-The token is a fine-grained personal access token of `gurza`, with `iskri-ai` as the resource owner, access to `dns-check` only, and the Actions read and write permission plus the Metadata read that GitHub adds to every token. It is valid for one year, and GitHub emails the owner before it expires.
+The token is a fine-grained personal access token with access to this repo only and the Actions read and write permission.
 
 A disabled workflow, an expired token or a file GitHub can't parse makes the dispatch call fail, and cron-job.org emails about it. A missing daily summary with no red run can mean the summary job isn't calling, or its body doesn't send `heartbeat=true`.
-
-To rotate the token:
-
-1. Create a new token with the same settings.
-2. Replace the `Authorization` header in both jobs.
-3. Start one job by hand in cron-job.org and check that its run passes.
-4. Revoke the old token.
-
-To hand over the scheduler, the new maintainer issues their own token, takes over the jobs in their own cron-job.org account or the existing one, revokes the old token and updates the owner in this section.
 
 ## Operations
 
