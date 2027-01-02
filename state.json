@@ -8,67 +8,67 @@
     "status": "ok"
   },
   "records 5iaspd2uw7ee CNAME": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records @ A": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records @ AAAA": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records @ CAA": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records @ MX": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records @ TXT": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records _dmarc TXT": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records _github-pages-challenge-iskri-ai TXT": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records demo A": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records demo AAAA": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records demo CAA": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records egt42dntsvj34rblmdjo-1._domainkey CNAME": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records egt42dntsvj34rblmdjo-2._domainkey CNAME": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records selcloud._domainkey TXT": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "records www CNAME": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   },
   "soa": {
-    "since": "2027-01-02T14:42:30.924686+00:00",
-    "status": "unknown"
+    "since": "2027-01-02T15:09:06.138983+00:00",
+    "status": "ok"
   }
 }
